@@ -47,5 +47,8 @@ Xây dựng bằng **ASP.NET Core MVC**, **Entity Framework Core** và **SQL Ser
 "ConnectionStrings": {
   "DefaultConnection": "Server=DESKTOP-ABC123\\SQLEXPRESS;Database=QuanLyXYZ;Trusted_Connection=True;MultipleActiveResultSets=true"
 }
-
+```
+---
+### 4. Chạy dự án
+Nhấn Ctrl + F5 hoặc bấm nút ▶️ Start Without Debugging để chạy web.
  
